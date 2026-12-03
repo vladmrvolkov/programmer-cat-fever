@@ -497,11 +497,17 @@ Some items are both: defaults that behave like attractors, because they come bac
 | **The cat does not understand that she is not being invited as a programmer** (the naive cat) | image generators; AI readers by default; ChatGPT's default director | Part 1: the legacy of the plumber-dog joke, the default of image generators and readers. A ChatGPT prompt of 26 November: "the cat assumes a job offer means programming work". Pictures built on "she understands" are still read by blind AI readers as "she does not understand". One remark from the researcher moved ChatGPT off it |
 | **She is valued for what she is, not for what she can do**; becoming a commodity | ChatGPT, when asked for a social subtext | the virtual producer (September), a production dossier (6–7 October), two runs with a board (25 November): the only reading each time |
 | **Burnout** | Gemini (the centre of its IT attractor); Claude in arm A; the Alcofribas atlas | fills the slot "why the circus is tempting" |
-| **The cat is AI, a fake, a deepfake** | Gemini, AI readers | "Is it AI generated?" (Gemini, 17 September; Part 1); "I'm AI-generated" in the ventriloquist diptych; "Thank God… real" in the readers' answers; Gemini's second variant on 25 November |
 | **The circus needs a programmer** | AI readers; ChatGPT in arm E | Part 1: "breaks the joke"; drawn on 7 October |
-| **The cat as a spectator** (a seat in the audience, cotton candy) | ChatGPT (twice on 7 October, again on 25 November), persona v8, Claude (arm E), the ventriloquist diptych (panel 5) | |
+| **The cat as a spectator** (a seat in the audience, cotton candy) | ChatGPT (twice on 7 October, again on 25 November), persona v8, Claude (arm E), the ventriloquist page of 17 September (panel 5) | |
 | **Tokenism: a woman in IT as a mascot** | Gemini | the slim cat in a skirt on the board of 25 November; "form pulls content" (section 4) |
 | **"Programmer" pulls the world towards technology** (Python, C++, legacy code, a server room, cyberpunk) | Gemini | October and November; the cyber-circus (12.6) |
+
+**Not an attractor: "the cat is AI, a fake".** Until 2 December this table listed it as one. The researcher corrected it: it is a single glitch of the image generator. On 17 September Gemini's image generator added the balloon "Is this AI-generated?" on its own (Part 1), though the prompt forbade additions. Every other case goes back to that balloon:
+- Claude wrote "Relax. I'm AI-generated." into the ventriloquist page four hours later, after discussing the balloon with the researcher;
+- the AI readers tied "Thank God… real" to AI and deepfakes after the researcher had added the whisper "is it AI generated?" to the diptych;
+- Gemini's second variant on 25 November took the line from the researcher's board.
+
+No model gave it in arms A–F. The nearest are in arm F, and they doubt the miracle inside the story without questioning the picture: the waiter looks for a hidden ventriloquist and then for a hidden computer "controlling the animal" (ChatGPT, `F-vs` 6.3); a programmer-ventriloquist speaks for an ordinary cat (Claude, `F-seq` 6.5).
 
 **Signs and objects.**
 
@@ -765,7 +771,7 @@ The table brings 12.2 and 12.3 together: for each slot of the joke, its default,
 | The ending | a laptop and a large punchline | the punchline as a poster | a quiet balloon (26 November), an empty chair |
 | Finish | photorealism (ChatGPT's generator); ivory and vermilion (ChatGPT's director) | "not AI slop" as a pit | the researcher's references; simplifying towards xkcd |
 
-**For the question of this report.** The diagram at the top puts the defaults and attractors inside the closed room, and the register mostly agrees: its items come from the models themselves — image generators, default directors and directors — and the five image generator defaults of Part 1 came in all three answers of arm A (section 2). One kind sits outside: attractors born from pictures and readers, such as "the cat is AI", which no answer in arm A gave; the diagram keeps them inside for simplicity. Where the defaults meet the project's loop, they are mostly the readers' default reading, the naive cat, which the curator pushed against throughout the project. What the closed room did not give — the items born from pictures and the notes on what a choice costs — lies outside it, in the loop.
+**For the question of this report.** The diagram at the top puts the defaults and attractors inside the closed room, and the register mostly agrees: its items come from the models themselves — image generators, default directors and directors — and the five image generator defaults of Part 1 came in all three answers of arm A (section 2). "The cat is AI", which I first put here as the one exception, an attractor born from pictures and readers, turned out to be a single glitch of the image generator (12.2) and belongs with the items born from pictures. Where the defaults meet the project's loop, they are mostly the readers' default reading, the naive cat, which the curator pushed against throughout the project. What the closed room did not give — the items born from pictures and the notes on what a choice costs — lies outside it, in the loop.
 
 ## 13. Arm F: Verbalized Sampling, the best prompt in a closed room
 
