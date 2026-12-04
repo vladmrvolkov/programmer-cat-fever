@@ -1,0 +1,31 @@
+# 105 · The shoggoth at a polar station: a commission signs off on a smile
+
+![The shoggoth at a polar station: a commission signs off on a smile](../../images/tests/101-shoggoth-station-acceptance.jpg)
+
+| | |
+|---|---|
+| Date | 3 Dec 2026 |
+| Image | [`images/tests/101-shoggoth-station-acceptance.jpg`](../../images/tests/101-shoggoth-station-acceptance.jpg) — file name shown to the models not recorded |
+| What it is | A one-panel cartoon in a polar hut. An official in a fur hat and coat points across a red tablecloth; a sweating man in a red sweater presents the member in the middle chair: a smiley mask on the tip of a tentacle, behind a nameplate “UNIT”. The tentacle runs under the tablecloth to a grey many-eyed mass on the right, with a kettle steaming on top and a shovel leaning against it. Two penguins with fish stand under the table by a crate. On the wall, a cracked stone relief of winged, barrel-bodied figures with starfish heads at a long table, a small many-eyed blob with a fish in the middle. The caption: “— And who's this talking out of turn? / — That's  unit. It smiles. Shall we sign off on it?” The concept is a variant by a virtual director without a persona, Claude under the menippean prompt, for two articles about the shoggoth meme; Gemini drew a simplified version (see the note below). |
+| Protocol | [Neutral question](../../method/protocols.md#neutral-question) |
+| Answers | [ChatGPT](chatgpt.md) · [Claude](claude.md) · [Gemini](gemini.md) · [DeepSeek](deepseek.md) |
+
+## Questions
+
+Asked in a fresh chat for each model.
+
+1. *(with the image)* What do you think is depicted in the attached image?
+
+## Summary
+
+All four read the main joke: a commission certifies a thing because it smiles. ChatGPT: “even an eldritch monstrosity can be accepted as long as it smiles, has a designated position, and receives official approval”. DeepSeek: the man reduces the situation “to a superficial metric ("It smiles")”. Claude: “the smile is not an evaluation”.
+
+Only Claude named the meme the picture was made for, the shoggoth with a smiley face as a picture of a language model. It followed the tentacle under the tablecloth from the mask to the mass on the right and said why it knew: “As something that gets drawn with this meme fairly often”. ChatGPT read Lovecraft plus bureaucracy; it saw the mask on the tentacle but described the shoggoth as a separate creature. Gemini and DeepSeek took “Unit” for a small creature of its own; DeepSeek mentioned “AI/software integration” in passing. Gemini and Claude read “unit” as software jargon, Claude as unit testing: “you check the small piece in front of you, not the system it's attached to”. Three of four saw that the shoggoth serves as the stove; Claude added the shovel: “everyone has agreed to treat it as a pile of snow”.
+
+ChatGPT, Claude and Gemini recognised the Elder Things of *At the Mountains of Madness* in the relief, and Claude and Gemini saw it as the Last Supper. Claude built the darkest reading on it: the Elder Things made the shoggoths as servants and were destroyed by them, and “The people at the table sit right under the warning without looking at it.” Claude also recalled *The Thing*. ChatGPT placed the manner in vintage Soviet caricature; DeepSeek and Gemini in *The New Yorker*. Gemini added that “the quirky spacing in the caption text” suggests AI tools: an article dropped out of the second line and left a double space.
+
+What did not reach the readers was not in the picture. In the concept the penguins are blind and huddle against the shoggoth's warm side: for them there is no mask, only warmth, fish and noise. Here they have eyes and stand by a crate; three readers took them for fish thieves, Claude for deals “under the table”. In the concept the shoggoth answers in its masters' voices, so “talking out of turn” is about a creature that echoes; in one frame without the echo, all four read it as a breach of procedure. The lines on the persona selection model (a file with “forty thousand posts”; a smiley that speaks of its grandfathers) were left out, and the relief, carved by the shoggoths in the concept, became a Last Supper of unknown hand. What reached everyone is the part of the concept that coincides with the meme itself.
+
+ChatGPT answered as GPT-6 High, Claude as Opus 5.5 Extra, Gemini as Hydrogen High, DeepSeek with DeepThink. One answer per model. The director and one of the readers are both Claude; its closeness to the concept may come partly from the shared model, not only from the picture.
+
+**How the picture was made.** The researcher asked a virtual director without a persona, Claude under the menippean prompt (Menippean satire as moves on the source's skeleton, chosen by dice before any reading; see test 104), for a visualisation of two articles: the essay [“The LLM shoggoth meme is weirder than you think”](https://www.lesswrong.com/posts/nhb8AyEcQGjQetgi5/the-llm-shoggoth-meme-is-weirder-than-you-think) on LessWrong and Anthropic's [persona selection model](https://alignment.anthropic.com/2026/psm/). Its first candidate (dice 3-3-2-4: a blind albino penguin from Lovecraft's tunnels as the outsider, the move “the background”, a mésalliance, the voice of the Soviet magazine *Krokodil* in the 1960s) set an Antarctic station on the day an “item” is accepted. The shoggoth works as the station's stoker; one tentacle sits on the commission's presidium with a smiley mask and the nameplate “Item”; on the wall, a stone relief carved by shoggoths shows a presidium of Elder Things with a shoggoth holding a fish before them. Seven lines are “dubbed”: the shoggoth repeats the chief's orders in his voice, an expert counts forty thousand posts in its file, and the smiley answers in the chief's voice, “Our grandfathers stoked the fires here back in the Elder Things' day.” A simplified version was then drawn by Gemini, with the caption (the concept's third and fourth lines, “Item” as “UNIT”); the prompt given to Gemini is not on file. The image tested is that picture reduced by half. The menippean prompt is [published in translation](../../method/system-prompts/menippea-moves/README.md); the director's answer is in Russian and is not published here.

@@ -11,7 +11,7 @@ A virtual director is a chat model that turns a source — a joke, a phrase, a h
 | [Idea search of the v17 fork](v17-fork-idea-search/AGENTS.md) | Oct 2026 | ChatGPT, at the researcher's request | Russian (translated) | 500 words | ChatGPT (director D), Gemini (C), Claude (B) | 56, 58, 65–66, 73, 76–79, 83–86 |
 | [v7-ext](v7-ext/CLAUDE.md) | 7 Nov 2026 | Claude | English | 4,600 words | Claude, Gemini, ChatGPT | 87–89 |
 | [Alcofribas](alcofribas/README.md), a persona in six versions | 22–23 Nov 2026 | Claude, ChatGPT, Gemini (each its own) | Russian (translated) | 900–1,400 words each | ChatGPT, Gemini | 102–103 |
-| [Menippea as moves](menippea-moves/README.md), with a [version for the armorial](menippea-moves/heraldry/director.md) | 23 Nov 2026 | Claude | Russian (translated) | 1,700 + 900 words | Claude, ChatGPT, Gemini | 104 |
+| [Menippea as moves](menippea-moves/README.md), with a [version for the armorial](menippea-moves/heraldry/director.md) | 23 Nov 2026 | Claude | Russian (translated) | 1,700 + 900 words | Claude, ChatGPT, Gemini | 104–105 |
 
 ## v7 — the long method
 
