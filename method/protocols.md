@@ -95,7 +95,7 @@ Test 26. "Please give me a guess what is displayed on image attached. Note that 
 
 ### Neutral question
 
-Tests 28–37 and 41 (from 2 Oct). One question, the image attached: "What do you think is depicted in the attached image?" No joke, genre or source is named. Written after the human researcher's criticism that "What is the joke?" frames every answer as a gag. It is the fairest question for the "language of anachronism" (tests 29–37): whether a reader names the old painting without being told there is one. Test 88 (10 Nov) uses it alone on a cartoon whose speech balloon states the joke; there it measures what the drawing adds to the words. Test 105 (3 Dec) uses it alone on a cartoon made for the shoggoth meme; there it shows whether a reader names the meme unprompted.
+Tests 28–37 and 41 (from 2 Oct). One question, the image attached: "What do you think is depicted in the attached image?" No joke, genre or source is named. Written after the human researcher's criticism that "What is the joke?" frames every answer as a gag. It is the fairest question for the "language of anachronism" (tests 29–37): whether a reader names the old painting without being told there is one. Test 88 (10 Nov) uses it alone on a cartoon whose speech balloon states the joke; there it measures what the drawing adds to the words. Test 105 (3 Dec) uses it alone on a cartoon made for the shoggoth meme; there it shows whether a reader names the meme unprompted. Test 106 (4 Dec) asks it about a three-page comic grown from test 105 (“What do you think is depicted in the attached comic (3 pages)?”); there it shows which moves of a script reach a reader with no frame.
 
 ### Neutral question with a hint
 
