@@ -71,6 +71,8 @@ The materials are published here as articles and reports are prepared.
 
 A virtual director is a chat model that turns a source into the idea of a picture and a ready-to-paste prompt for an image generator, offers the human researcher a choice of ideas, and reviews what the generator brings back. The directors worked under several system prompts; each test page says which director made its picture. The prompts without a persona are published in English in [System prompts](method/system-prompts/README.md).
 
+**Why "director" and not "artist"** (the researcher's reason for the term). Whoever writes the prompt, the researcher or a model, steers the process but does not fully control it: the image generator brings its own defaults, the readers bring their own readings, and the director's tools are another take and selection, as on a film set. An artist with a brush would be the "Author-God" of the picture; generation gives nobody that position. The virtual director is also a project rather than the current state: so far the human researcher stays in the loop as a temporary crutch, choosing the ideas and deciding when to stop. In simple cases, the researcher notes, a director already does the job, as with the polar-bear pun and the engraving of the discovery of iodine.
+
 | Director's prompt | When | Directors | Persona | What sets it apart | Tests | Prompt |
 |---|---|---|---|---|---|---|
 | First director prompt | 17 Sep | Claude | none | written by Claude from the researcher's requirements (not slop, substance, a stylistic basis, Menippean satire); the manga with the fork and the noir | 16, 19–20, 38 and their follow-ups | not published, superseded by v7 |

@@ -1,6 +1,6 @@
 # Starting conditions and target criteria
 
-These are the rules the experiment started with: what the human was allowed to do, and what counted as a successful image. The researcher wrote them in Russian for the framing article; the English translation is Claude's, and so is the note marked *(Claude)*. Later runs added many more requirements; the conditions below are the starting point.
+These are the rules the experiment started with: what the human was allowed to do, and what counted as a successful image. The researcher wrote them in Russian for the framing article; the English translation is Claude's, and so are the notes marked *(Claude)*. Later runs added many more requirements; the conditions below are the starting point.
 
 ## Starting conditions
 
@@ -9,6 +9,8 @@ These are the rules the experiment started with: what the human was allowed to d
 3. **No theoretical preparation beforehand.** The thesis under test is that "anyone" can create any content with AI, and that this content need not be AI slop. The work is done from the point of view of someone who occasionally needs an illustration, not of someone who makes images all the time, with AI or without.
 4. **The curator has no "right answer" in mind (or on disk) beforehand**, so as not to push the AI towards it. This requirement was intuitive at first; later cases showed that it was productive: a virtual producer kills the creativity of a virtual director. For the same reason the curator should not need the image for a practical purpose at the time — it is not a commission for an illustration to a particular publication. In practice, of course, a user will need a specific image; but the experiment set out to show the creativity of AI, not of the human.
 5. **Reference images may be used for style and details, but not for the main idea of the solution**, except when the task itself is to reinterpret a source image.
+
+*(Claude)* **Where "choose, not specify" came from, and what was left out.** On 2 September, the second day of the experiment, Claude described the arrangement in a separate conversation with the researcher: "A good interface to an image generator is a personal RLHF loop in which the human works as the target function, not as the source of the specification", because people rank better than they produce. Claude traced the idea to the interactive evolution of images (Karl Sims, 1991; Picbreeder). In the same conversation Claude advised agreeing in advance on when to stop: "A human's ability to discriminate will always outrun the ability to execute: they will see defects they cannot fix, however many iterations they go through." (Both quotes translated from Russian.) No stopping rule was set. The experiment, planned for a few hours, lasted months.
 
 ## Target criteria for the resulting images
 

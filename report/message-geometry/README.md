@@ -88,6 +88,20 @@ In Jan van Eyck's *Annunciation* in the National Gallery of Art in Washington, M
 
 A fifteenth-century painter solved the same problem the generator faces, the other way round: he gave up the viewer's convenience for the addressee inside the picture. Next to the WELLBEING letter it makes a ready pair.
 
+## A wider class: lost relations
+
+*Added on 5 December 2026 from a conversation with the researcher. The analogies are the researcher's; the grouping is mine.*
+
+At the end of Tarkovsky's *Solaris* rain falls inside the father's house: the Ocean, which builds its copies from memory, does not know how things are arranged on Earth. The researcher compared this to the image generator's errors in placing objects. The comparison suggests that message geometry belongs to a wider class: the elements of the scene are right, but a relation between them is lost.
+- **Inside or outside:** the rain in the house.
+- **Facing or turned away:** the cases of this report.
+- **Earlier or later:** on one of the September manga pages (not published here) Gemini placed the panel with the last line to the left of the panel before it, so the cat's "Sounds tempting" reads after the ending.
+- **Whose:** the boss's chair in the interview, which the generator knew how to place better than the prompt did.
+
+Tarkovsky's rain is staged: the story has explained that the Ocean copies from memory, so the error reads as a statement. Without such a frame the same kind of error reads as a defect.
+
+**Giving the gaze a body.** The researcher also recalled that the camera of Tarkovsky's *Mirror* is called non-human, and compared it with the camera of a horror film as something creeps up on the hero. There are three different non-human cameras here. In a horror film someone non-human looks, but from one point. The camera of *Mirror* belongs to nobody, but it too stands at one point. The image generator's "camera" looks from everywhere and from no point at all: it assembles canonical views, as in the aspective of the Siamese cat or the frame that coincides with the proscenium (kind 6). The over-the-shoulder view recommended below is the horror film's subjective camera with the opposite sign: it gives the gaze a body. Readers, in turn, attribute a subject to the camera by themselves: in test [90](../../tests/90-cave-two-walls-in-desert/README.md), where the camera was raised above and behind the cave, the Claude reader took it for a philosopher's view from above: "this flattering sense of standing outside the cave is exactly what every prisoner feels".
+
 ## Can a prompt fix it?
 
 The researcher asked whether it would help to write "cheating out" and the like into prompts. My answer, and Gemini's, which agreed in the main:
