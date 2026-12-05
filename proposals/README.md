@@ -20,6 +20,7 @@ Each file covers one subject and says which tests and reports it belongs to. Onl
 | [red-ink.md](red-ink.md) | the red ink joke in Žižek's reading | ChatGPT (D) and Claude (B), reworked v17 | 83–86 | — |
 | [colorless-green-ideas.md](colorless-green-ideas.md) | "Colorless green ideas sleep furiously" | Claude persona v17 (A); ChatGPT, reworked v17 (D) | 77–79 | — |
 | [manna.md](manna.md) | a text for Warhol's and Yakovlev's paintings | Claude, v7-ext | 87 | — |
+| [shoggoth-station.md](shoggoth-station.md) | two articles on the shoggoth meme; a comic script grown from the concept | Claude, menippea as moves; the comic script by Claude and ChatGPT in Codex, no director | 105, 106 | — |
 
 The published system prompts are in [method/system-prompts](../method/system-prompts/README.md). The persona prompts v10, v16 and v17 are not published; the [idea search](../method/system-prompts/v17-fork-idea-search/AGENTS.md) that ChatGPT added to v17 is, and so are the six versions of [Alcofribas](../method/system-prompts/alcofribas/README.md) and [Menippea as moves](../method/system-prompts/menippea-moves/README.md) (since 25 November).
 
