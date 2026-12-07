@@ -7,11 +7,12 @@ A virtual director is a chat model that turns a source — a joke, a phrase, a h
 | Prompt | Date | Written by | Language of the original | Size | Used by | Tests |
 |---|---|---|---|---|---|---|
 | [v7](v7/CLAUDE.md), with [image requirements](v7/image-requirements.md) and [pipeline](v7/pipeline.md) | 22–30 Sep 2026 | Claude, from the researcher's requirements | English | 3,900 + 2,000 + 2,900 words | ChatGPT, Claude | 07–08, 11–15, 17, 22 |
-| [v10 without a persona](v10-without-persona/CLAUDE.md) | 4 Oct 2026 | Claude, from the persona prompt v10 | Russian (translated) | 940 words | Claude; ChatGPT | 40 |
+| [v10 without a persona](v10-without-persona/prompt.md) | 4 Oct 2026 | Claude, from the persona prompt v10 | Russian (translated) | 940 words | Claude; ChatGPT | 40 |
 | [Idea search of the v17 fork](v17-fork-idea-search/AGENTS.md) | Oct 2026 | ChatGPT, at the researcher's request | Russian (translated) | 500 words | ChatGPT (director D), Gemini (C), Claude (B) | 56, 58, 65–66, 73, 76–79, 83–86 |
 | [v7-ext](v7-ext/CLAUDE.md) | 7 Nov 2026 | Claude | English | 4,600 words | Claude, Gemini, ChatGPT | 87–89 |
 | [Alcofribas](alcofribas/README.md), a persona in six versions | 22–23 Nov 2026 | Claude, ChatGPT, Gemini (each its own) | Russian (translated) | 900–1,400 words each | ChatGPT, Gemini | 102–103 |
 | [Menippea as moves](menippea-moves/README.md), with a [version for the armorial](menippea-moves/heraldry/director.md) | 23 Nov 2026 | Claude | Russian (translated) | 1,700 + 900 words | Claude, ChatGPT, Gemini | 104–105 |
+| [The world first, v20](v20-world-first/README.md) | 5–6 Dec 2026 | Claude, from a process prompt by ChatGPT | Russian (translated) | 2,900 words | Claude, ChatGPT | 107–110 |
 
 ## v7 — the long method
 
@@ -44,6 +45,10 @@ Claude's Alcofribas prompt without the persona: Menippean satire as twelve moves
 - Earlier director prompts (up to v6), superseded by v7.
 - The persona prompts v8–v17, in Russian: among them the sign-painter cat (v10), an awakened Egyptian scribe (v11), a stoker-artist of the late-Soviet underground (v12), a silent frog from the Chōjū-giga scroll (v13), a dark governess (v14), and the connoisseur cat Semantiy Turbulentov (v16, written by the researcher) who paints in "the language of anachronism", with v17 making anachronism an explicit rule.
 - Persona-free versions of v11 and v13 (5 Oct): written, never run.
+
+## The world first (v20)
+
+A director without a persona that builds the source's world before any idea: ten to fifteen lines on what is ordinary and what is a miracle, who depends on whom, what was before and after, material life, who pays, with facts, inventions and things to check kept apart. From the world it takes one of two paths: fan fiction, a new episode in that world, or camera work, the known episode found by walking the camera round the world. It keeps the default written down first, the council of outsiders, the voices, the moves and the dice of Menippea as moves, and the process hygiene of a prompt drafted by ChatGPT. The human generates the pictures and shows them to the readers. Claude and ChatGPT directed under it on 6 December; tests 107–110 come from the ChatGPT director. More in its [README](v20-world-first/README.md).
 
 ---
 

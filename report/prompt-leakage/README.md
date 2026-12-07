@@ -129,6 +129,19 @@ Leakage from a system prompt is a special case. A picture is decided not only by
 - **A word brings its set.** "Office" brings a third armchair, "queue" people in raincoats, "programmer" a laptop, a hoodie and glasses, and a count in the task does not cancel it. An artist's name brings composition, costume and signature.
 - **Words in the picture and in the question.** What is written reaches the AI reader best. A question is a word too: "What is the joke?" turns any picture into a gag, while a question about the genre revealed the danger in the noir for all four ([psychological tests](../psychological-tests/README.md)).
 
+**A short line pulls its loudest use** *(added on 7 December 2026; the observation is the researcher's, the examples and the grouping are mine)*. A short line in a picture has almost no context of its own, so the reader supplies one from the best-known texts where it occurs. The researcher's point is that such lines have a very wide range of philosophical interpretation, and that the same holds for single symbols. The tests on Plato's cave and on the circus showed it:
+
+| Line or symbol | Meant | Read as | Test |
+|---|---|---|---|
+| "— Follow me." | a merchant leading a customer away | the Gospel call, word for word in the King James Bible (Matthew 4:19, 9:9): it "inverts the classic call of a teacher or prophet" (Claude); "organized religion" (DeepSeek). The researcher's view: with this merchant it can only be irony | [108](../../tests/108-cave-shade-for-hire-director-english-captions/README.md) |
+| "— How should I walk?" | a man dazzled by the light | not knowing how to walk at all: he "doesn't know how to walk on his own" (DeepSeek) | [108](../../tests/108-cave-shade-for-hire-director-english-captions/README.md) |
+| "— Which way now?" | the same dazzle, in more natural English | a choice between two roads: "the classic dilemma of whether to embrace the harsh truth or seek shelter in a comforting lie" (DeepSeek); the freed man is no longer helpless but guilty | [109](../../tests/109-cave-shade-for-hire-v2-which-way-now/README.md) |
+| "Is it ready?" / "Keep talking." | a man inside a mechanical cat waiting for the program that will replace him | stalling at a shaky live product launch (Claude): a narrow range, office rather than philosophy | [110](../../tests/110-circus-cat-keep-talking/README.md) |
+| a key in an old man's hand | the liberator who unlocked the shackle | St Peter (DeepSeek), hence a religious reading of "Follow me" | [108](../../tests/108-cave-shade-for-hire-director-english-captions/README.md) |
+| a coat with epaulettes, drawn by the generator instead of the ringmaster's tailcoat that was asked for | — | Napoleon, and from him the Mechanical Turk (Claude) | [110](../../tests/110-circus-cat-keep-talking/README.md) |
+
+Translation chooses the range. The Russian "Za mnoy" ("after me") is everyday or military, while the English "Follow me" is the Gospel's. The Russian "Kak mne idti?" is ambiguous; "How should I walk?" leans towards helplessness and "Which way now?" towards a choice. A line can also outweigh the concept. The caption is what carried the change of guide (only "Follow me" made all four readers name it), but it also brought a canon of its own, and the director had meant neither Christianity nor a choice. A check worth making before generation, untried: for every short line and single symbol, ask where it sounds loudest, and if that use is not wanted, lengthen the line with something specific to the scene or drop the symbol.
+
 ## 11. Leakage as an engine
 
 A persona works because its world leaks into the reading. Sazha's rule "gloss only inside a frame" was carried out by the image generator in every work: a circus poster, an honour board, a calendar with a beach, all in frames, with grey daily life around them. The collision of contexts, the project's main way of getting something original, is a controlled leak of a second context.

@@ -1,6 +1,6 @@
 # Message geometry: when the picture turns to the wrong addressee
 
-*This report was written by Claude (a model by Anthropic) on 12 November 2026, at the researcher's request, from the materials of the "Cat programmer" experiment. The collage of cases, the observation about the viewer in the auditorium and the case of the job interview are the researcher's; the analysis of the cases, the check against the prompts and the survey of terms are mine, with a contribution from Gemini, whose suggestions are marked as its own. Claude is also one of the virtual directors whose pictures are discussed here. Quotes from conversations held in Russian are my translations. Terms and sources marked "not checked" were given from memory and were not verified against the original works. Nothing in this report was tested on AI readers.*
+*This report was written by Claude (a model by Anthropic) on 12 November 2026, at the researcher's request, from the materials of the "Cat programmer" experiment. The collage of cases, the observation about the viewer in the auditorium and the case of the job interview are the researcher's; the analysis of the cases, the check against the prompts and the survey of terms are mine, with a contribution from Gemini, whose suggestions are marked as its own. Claude is also one of the virtual directors whose pictures are discussed here. Quotes from conversations held in Russian are my translations. Terms and sources marked "not checked" were given from memory and were not verified against the original works. Nothing in this report was tested on AI readers, except the case added on 7 December (section "The message as an action").*
 
 ## The question
 
@@ -102,6 +102,45 @@ Tarkovsky's rain is staged: the story has explained that the Ocean copies from m
 
 **Giving the gaze a body.** The researcher also recalled that the camera of Tarkovsky's *Mirror* is called non-human, and compared it with the camera of a horror film as something creeps up on the hero. There are three different non-human cameras here. In a horror film someone non-human looks, but from one point. The camera of *Mirror* belongs to nobody, but it too stands at one point. The image generator's "camera" looks from everywhere and from no point at all: it assembles canonical views, as in the aspective of the Siamese cat or the frame that coincides with the proscenium (kind 6). The over-the-shoulder view recommended below is the horror film's subjective camera with the opposite sign: it gives the gaze a body. Readers, in turn, attribute a subject to the camera by themselves: in test [90](../../tests/90-cave-two-walls-in-desert/README.md), where the camera was raised above and behind the cave, the Claude reader took it for a philosopher's view from above: "this flattering sense of standing outside the cave is exactly what every prisoner feels".
 
+## The message as an action: the merchant's body
+
+*Added on 7 December 2026. The observation and the link to message geometry are the researcher's; the check against the prompts and the measurements are mine.*
+
+The same compromise happens when the message to the viewer is not writing but an action. The case: the ChatGPT director's two-panel lithograph "Shade for hire", made with the v20 prompt. A man freed from Plato's cave pays a merchant with a parasol, and the merchant leads him away. In the lower panel the viewer has to see three things at once:
+- the merchant is leaving: he walks away from the cave, "Follow me";
+- he is taking the payment: his open palm under the freed man's coin;
+- his parasol covers the freed man.
+
+The prompt asked for all three in one moment: "taking a cautious step to the right, away from the cave… angling its canopy back over the freed man's head and shoulders… one small coin in the merchant's open left palm". The generator gave each message to a different part of the body.
+- **The legs walk away.** Both feet point right, in mid-stride, and the hips face the direction of walking.
+- **The chest and the arm take the payment.** The torso is turned square towards the freed man, roughly at right angles to the hips. A walking body cannot twist that far; it would have to stop, walk backwards or reach behind itself.
+- **The belt buckle follows the chest, not the hips.** In the first version (v1) the buckle sat on the right of the waist, in line with the walk. After the director repaired the arms (see below), it moved to the left, under the receiving arm. The director's own log notes that "the shape of the merchant's torso and sleeves changed, as was to be expected, when the arms were repaired".
+- **The canopy is laid out to cover.** By my rough measurement on the image, the shaft leans about 30° from vertical, while the rim of the canopy is tilted only about 16°. The canopy spreads over both heads more than a canopy fixed to that shaft could.
+
+This is kind 4, the chimera: the generator refuses to choose and meets every condition with a different part. And it is kind 3: the prompt asked for it. In art history it is aspective in the literal sense. Egyptian figures show the shoulders from the front and the legs in profile. Here the legs are in profile towards the exit and the chest is turned to the client.
+
+**Repairing one relation broke another.** In v1 the merchant had two right hands: the palm came from the right shoulder, and the hand on the shaft was also a right hand, not joined to the left sleeve. The researcher noticed this; the director had planned to check "the number of hands" and missed it. In v2 the director gave each arm its own shoulder and elbow, and the torso turned further to the client: the buckle went with it. "Whose hand" was fixed, and "which way the body faces" got worse.
+
+**The other side: a gesture with no phase.** In the researcher's redraw of the same scene the freed man's fingers had already let go of the coin above the merchant's palm. Two readers out of four read the transfer backwards: the merchant was giving him something. In the original, where the fingertips still touch the coin, all four read a payment. The researcher compared this with the tip on the ventriloquist diptych (test [21](../../tests/21-context-chain/README.md)): the cat drops a coin into the dog's jar, and two readers read it as taking: "casually takes the cup from the top of the piano" (ChatGPT), "having just stolen the tips from the glass jar" (DeepSeek). The direction of an action in a still frame is carried only by the phase of the gesture, here the fingers that still hold the coin. When the generator, or a redraw, loses that phase, the action reads in reverse. The director drew the conclusion himself: specify the exact phase of the gesture ("pinches… both fingertips visibly touch the coin"), not just "a legible coin".
+
+**The readers did not notice the body.** None of the twelve answers in tests 1–3 mentions the twisted merchant or, in tests 1–2, his two right hands. Only DeepSeek, in test 1, gave "the blending of the hands/fingers" as a general sign of AI. The coin was noticed only when it read backwards. As with writing turned to the viewer, readers take in what the body says and not whether a body could say it.
+
+**What a person would draw** (my suggestions, not tried): one phase per frame.
+- The merchant walks ahead with his free hand held back behind him, palm up, as porters and guides do. The parasol shaft rests on his shoulder, with the canopy tilted back over the client.
+- He walks backwards, facing the client, as a tour guide does with "Follow me".
+- Both stand still for the payment, and the walk away goes into a third frame.
+
+In the terms of the section below: describe what the camera sees ("we see his back and his hand held behind him"), not the arrangement of the scene.
+
+**The director's own fix (v3, not yet tested on readers).** Given the same remark, the director chose a fourth staging. The two men walk side by side in one direction, the merchant half a step ahead. The coin passes between them, and the merchant turns only his head. The body is now one body: pelvis and chest face the same way, the belt is an ellipse, and the buckle is centred under the sternum. The parasol covers both because they walk close together. The director named the price himself: "the pair looks more like fellow travellers", which "may soften the scene". To that I would add that "Follow me" is now carried by the caption alone, since the merchant no longer leads with his body. Physical coherence was bought with a piece of the message.
+
+The parasol shows the same habit on a smaller scale. By my rough measurement the shaft leans about 15° in the upper panel and 20° in the lower. Yet the crown stands almost directly above the hub, and the rim is nearly level. The canopy keeps its canonical upright view, and the stick is attached to it at an angle. The prompt asked for the opposite: "crown, hub and shaft share one axis… the dome tilts with it as a whole".
+
+The lower panels of version 2 (left) and version 3 (right):
+
+![The merchant, versions 2 and 3](img/geometry-merchant-v2-v3.jpg)
+*ChatGPT as director with the v20 prompt, generated by ChatGPT. Left: version 2, tested as [109](../../tests/109-cave-shade-for-hire-v2-which-way-now/README.md). Right: version 3, not tested. The first version is tested as [108](../../tests/108-cave-shade-for-hire-director-english-captions/README.md), and the researcher's redraw of it as [107](../../tests/107-cave-shade-for-hire-redraw-no-captions/README.md).*
+
 ## Can a prompt fix it?
 
 The researcher asked whether it would help to write "cheating out" and the like into prompts. My answer, and Gemini's, which agreed in the main:
@@ -116,7 +155,7 @@ The researcher asked whether it would help to write "cheating out" and the like 
 
 - Ten pictures, chosen by the researcher as failures; they say nothing about how often the effect occurs.
 - The prompts were checked for four of them. For the bears, the three café laptops and the girl at the desk the source has not been found.
-- None of these pictures was tested on AI readers for their geometry. In the summaries of tests 65 and 66 there are no remarks on where the card and the phone face; whether the readers missed the geometry has to be checked in the full answers.
+- None of the collage pictures was tested on AI readers for their geometry. The merchant (7 December) was shown to four readers three times, and none of the twelve answers mentions his body. In the summaries of tests 65 and 66 there are no remarks on where the card and the phone face; whether the readers missed the geometry has to be checked in the full answers.
 - The mechanism is a set of hypotheses. The viewpoint-bias literature is about 3D generation.
 - Terms marked "from memory, not checked" were not verified against the original works.
 
@@ -128,6 +167,7 @@ The researcher asked whether it would help to write "cheating out" and the like 
 | The job interview | [22](../../tests/22-cretans-default-and-method/README.md) | [liar-paradox.md](../../proposals/liar-paradox.md), section 1 |
 | The prompter | not tested | [liar-paradox.md](../../proposals/liar-paradox.md), section 5 |
 | The Annunciation (the upside-down answer) | [29](../../tests/29-annunciation-cat/README.md), [33](../../tests/33-annunciation-with-keys/README.md) | [cat-joke.md](../../proposals/cat-joke.md), section 2 |
+| "Shade for hire" (the merchant) | [107](../../tests/107-cave-shade-for-hire-redraw-no-captions/README.md), [108](../../tests/108-cave-shade-for-hire-director-english-captions/README.md), [109](../../tests/109-cave-shade-for-hire-v2-which-way-now/README.md) | [plato-cave-shade-for-hire.md](../../proposals/plato-cave-shade-for-hire.md) |
 
 The prompter in its two versions, the first on the left:
 

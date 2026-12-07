@@ -15,8 +15,9 @@ The researcher gave it to each director in Russian with this English translation
 | 3 | the first director (A), v17 persona | Claude | persona prompt v17 | 3 October | the Calling of Matthew (test [35](../tests/35-calling-of-matthew-cat/README.md)) |
 | 4 | director D | ChatGPT | the v17 persona prompt with the [idea search](../method/system-prompts/v17-fork-idea-search/AGENTS.md) | 22 October | "The flight is delayed" (tests [73](../tests/73-angel-after-degas-waiting/README.md), [76](../tests/76-angel-after-degas-director-original/README.md)) |
 | 5 | the menippean director | Gemini | [Menippea as moves](../method/system-prompts/menippea-moves/README.md) | 23 November | the vet at the station buffet (test [104](../tests/104-buffet-vet-idea-source-objection/README.md), after redrawing and an edit) |
+| 6 | a virtual director without a persona | ChatGPT in Codex (gpt-6-astra, extra-high reasoning) | the v20 prompt, [The world first](../method/system-prompts/v20-world-first/README.md) | 6 December | candidate 3 of the second phase, drawn by the director as a woodcut and redrawn by the researcher in Gemini (test [110](../tests/110-circus-cat-keep-talking/README.md)) |
 
-Section 5 was added on 25 November 2026, translated the same way. The concepts of the Alcofribas director on the same joke (test 102) are in [alcofribas.md](alcofribas.md).
+Section 5 was added on 25 November 2026, translated the same way. Section 6 was added on 7 December 2026, translated the same way. The concepts of the Alcofribas director on the same joke (test 102) are in [alcofribas.md](alcofribas.md).
 
 The personas of v16 and v17 are cats who used to be image-generating neural networks and now paint. They call the image generator "the apprentice". The persona prompts are not published.
 
@@ -351,3 +352,118 @@ Zakhodit (7→1) koshka (5→5) v (1→1) kafe (4→4) → **1-5-1-4** | zakazyv
 Which one do we make?
 
 *Candidate 3 was drawn by ChatGPT as six panels (23 November) and redrawn in pen (24 November). After four AI reviews of the pen page and a three-panel version from a prompt by Claude, ChatGPT edited it at the researcher's request: a "buffet | vet" sign, a cat-skeleton chart, a stethoscope, a laptop in the briefcase, a digital scale showing "7.0 kg", one napoleon handed to the cat, and a new last line, "no lollypops - strict kibble". That edit is the picture of test 104. Gemini drew candidates 1 and 3 in its own three-panel versions; they were not tested.*
+
+---
+
+## 6. A director without a persona under the v20 prompt — ChatGPT in Codex
+
+*The v20 prompt ([The world first](../method/system-prompts/v20-world-first/README.md)) asks the director to build the source's world before any idea: space and time, before, beside and after, with what is invented marked as invented. In the earlier turns of this conversation, not translated here, the director built the world of the joke and offered three candidates. The researcher then corrected it: the joke has a predecessor, the plumber dog, and is about xenophobia, and the cat, unlike the dog, understands where she is being invited. The researcher also asked it to unfold the world in time, before and after. The candidates and the readings of that run are summarised in [Bifurcation of options](../report/bifurcation-options/README.md), section 14. Only the two turns that lead to test 110 are translated.*
+
+### Researcher: I see. So if we were making an ordinary illustration or a comic, we would have one frame (a sequence of frames). Now the point of the visualisation shifts: we have the story from the joke, but what matters more is what happened after it. And the point of the gag or the satire moves into the second phase.
+
+Yes. **The joke's last line becomes a hinge: it finishes one gag and starts the next story.** The viewer has time to decide that they have understood everything, and then gets a continuation that changes the meaning of what he has already seen.
+
+In the first phase the cat recognises the role being imposed on her and answers the waiter. In the second it turns out **what each of them did with this conversation**. The cat could consider the question closed; the waiter could draw a conclusion she never expected. Or her answer really did change something, but the result turned out more complicated than the supposed victory.
+
+Then the centre of the satire shifts to the consequences of the meeting. The continuation must bring a new event: an act, a service, an offer, a second meeting. If it only confirms that the waiter is prejudiced, we are telling again what is already known.
+
+And the number of frames is free here. Both phases can be shown as a sequence. Or the joke can be given as text and the image can show only "after": the reader will join them on their own. Even one frame will then contain depth in time: the familiar backstory will change the meaning of what is happening.
+
+**The next step is to find the event of the second phase for whose sake the first is worth telling.** The return to the café is so far only a convenient stage: it lets us repeat the circumstances and make the change visible. The gag itself is still to be found.
+
+### Researcher: Try to find such variants
+
+I found three continuations. In all of them the original conversation is kept: the cat understands the offer, answers with the question about the programmer, and only then does the second phase begin.
+
+**The default continuation:** the waiter has learned his lesson, behaves correctly at the next meeting, and the cat is pleased.
+
+A more unpleasant possibility: he has learned to respect this particular cat, but has turned the ground of his respect into a requirement for everyone else.
+
+For this series I update the outsiders; I keep the pictorial voices as before:
+
+1. The café owner counts the takings; wants to make the unusual customer a regular.
+2. A repairer of clockwork toys judges by whether the mechanism works; wants everything to move, whoever is inside.
+3. A kitten thinks adults are creatures that get food; wants a pastry.
+4. The circus secretary understands the terms literally; wants to carry out every point of the agreement.
+5. A tourist from the future is used to talking things; wants to try the unusual service of a living human.
+6. Nobody included the candyfloss seller in the conversation about artists; she wants a lunch break.
+
+Dice on the next words of the joke (A/B/C/D; the word lengths of the Russian text): **9, 5, 1, 8 → 3/5/1/2; 4, 5, 10, 10 → 4/6/4/4; 2, 5, 9, 5 → 2/1/3/5.** The repeated fives in B were shifted first to 6, then to 1.
+
+**1. "And what does the kitten do?" — 3/5/1/2**
+
+Fan fiction, the next visit to the café. Here I give the cat a small child. The moves are **an inserted document and a scandal**.
+
+The waiter recognises the cat, smiles and pulls out a chair for her. She has come with a kitten and orders one more pastry.
+
+The waiter looks at the little one:
+
+**"And what does he do?"**
+
+A form with the field **"OCCUPATION:"** appears in front of the kitten. The kitten reaches for the pastry on the tray.
+
+In the last frame the cat has already tied the unfilled form round him as a bib and pushed the plate closer. The kitten eats. The waiter stands with his pen ready. At the next table a human toddler eats the same pastry; there is no form in front of him.
+
+The form is three frames in the grammar of **Persian book miniature**: tiered space, precise ceremonial gestures of the adults, two clearly comparable children's places. The last frame is the largest.
+
+**The new turn:** the profession the cat used to refuse an imposed role has become a pass into the café. The cat openly gets round the new procedure; the kitten gets its pastry.
+
+Here it is essential to keep the human child in the background. Without him the waiter's question is easily taken for an ordinary joke with a little one.
+
+**2. "Lunch with the whole team" — 4/6/4/4**
+
+Fan fiction. After the conversation it turns out that the circus really does need a programmer, for its ticket-selling system. The cat accepts a suitable job. The moves are **utopia and its price, and splitting**.
+
+The director confirms his nephew's promise:
+
+**"Any conditions."**
+
+The cat chooses the familiar café and asks:
+
+**"Lunch with the whole team."**
+
+The secretary brings literally the whole company: artists, workers, the orchestra, the cashier and the director himself.
+
+A big final frame: the café is packed. The acrobats and jugglers eat calmly. The waiter, with two trays, makes his way **along the backs of the chairs**, because it is no longer possible to pass between the tables.
+
+The director watches him with that same admiration:
+
+**"You should be in my circus."**
+
+The waiter meets the eyes of the cat, who sits before her coffee and pastry. Then he answers the uncle:
+
+**"Do you need a waiter?"**
+
+The form is **a fairground woodcut sheet**, three colours, flat figures, big gestures. The calm of the lunching company surrounds the only figure performing a breakneck act.
+
+**The new turn:** the waiter himself uses the answer he once failed to understand. The cat's condition is fulfilled; the work of providing this small well-being has fallen to him.
+
+The glance at the cat before the answer is needed so that it reads as a conscious borrowing of her move.
+
+**3. "While the program isn't ready" — 2/1/3/5**
+
+Fan fiction. The director really does hire the cat for her profession: to automate the old act with a mechanical talking cat. The moves are **down, and crowning and decrowning**.
+
+In a shabby circus stands a big wooden cat head. The paint has peeled, the hinges have worked loose. A repairer is fiddling with the jaw.
+
+The audience sees the front of the act. The viewer of our image also sees the open back hatch: **the director sits inside**, his knees drawn up. He moves the jaw by hand and speaks the lines for the mechanical cat.
+
+The real cat has settled outside at a laptop. Coffee and a pastry beside her. She is busy with the program.
+
+From the cramped casing:
+
+**"Is it ready?"**
+
+The cat, still working:
+
+**"Keep talking."**
+
+The form is one large scene in the grammar of **Expressionist woodcut**: a heavy black casing with a man squeezed inside; free white space around the cat's small work table.
+
+**The new turn:** the cat got exactly professional work. While she does it, the director himself has to speak for the circus cat. His promise of "any conditions" has acquired a quite bodily price.
+
+Here it matters to show at once the stage front and its open back: the audience looks at the artificial talking cat, while the real one works outside its field of view.
+
+All three continuations can be attached to the comic with the original joke. The first and the third also allow a separate image of "after", if the viewer has already read the joke.
+
+*At the researcher's request the director generated candidates 1 and 3 itself as "after" sheets only. Candidate 1 became a single frame in the manner of a Persian miniature, with a kitten wearing a form as a bib; it was not tested. Candidate 3 became a woodcut; the researcher redrew it in Gemini in pen and ink, and that redraw is the picture of test 110.*

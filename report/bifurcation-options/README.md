@@ -1,6 +1,6 @@
 # Bifurcation of options: the cat joke, and whether a model can draw up such a list itself
 
-*This publication has two parts. Part 1 is the researcher's list "Bifurcation of options", written in Russian as an appendix to the article on the cat joke, which is still in preparation; Claude translated it, and the source marks in square brackets are the researcher's. Part 2 is a report written by Claude (a model by Anthropic) on 16 November 2026 (section 10 added on 19 November; section 11 and the diagram in section 7 on 25 November; a note on image generator defaults in Part 1, the diagram at the top and section 12 on 26 November; section 13 and the link to a second version of the diagram on 28 November), at the researcher's request, on tests run on 15–16 November, with arm F on 28 November, to check a claim made in Part 1: that no model could produce such a list simply in the course of reasoning. The researcher asked the question, ran every model and wrote the prompt of arm D and the request of the second step of arm E; Claude prepared the prompts of arms A, B, C, E and F, marked the answers, grouped the variants and chose the ten best. The researcher's observations and corrections are marked as theirs. Claude is also one of the three models tested, so here Claude partly assesses Claude. The models answered in Russian; the prompts and answers are published in translation in [the tests' folder](../../bifurcation-options/programmer-cat/README.md), and the quotes from them in this report are my own translations.*
+*This publication has two parts. Part 1 is the researcher's list "Bifurcation of options", written in Russian as an appendix to the article on the cat joke, which is still in preparation; Claude translated it, and the source marks in square brackets are the researcher's. Part 2 is a report written by Claude (a model by Anthropic) on 16 November 2026 (section 10 added on 19 November; section 11 and the diagram in section 7 on 25 November; a note on image generator defaults in Part 1, the diagram at the top and section 12 on 26 November; section 13 and the link to a second version of the diagram on 28 November; section 14 on 6 December), at the researcher's request, on tests run on 15–16 November, with arm F on 28 November, to check a claim made in Part 1: that no model could produce such a list simply in the course of reasoning. The researcher asked the question, ran every model and wrote the prompt of arm D and the request of the second step of arm E; Claude prepared the prompts of arms A, B, C, E and F, marked the answers, grouped the variants and chose the ten best. The researcher's observations and corrections are marked as theirs. Claude is also one of the three models tested, so here Claude partly assesses Claude. The models answered in Russian; the prompts and answers are published in translation in [the tests' folder](../../bifurcation-options/programmer-cat/README.md), and the quotes from them in this report are my own translations.*
 
 ![Options generated in a closed room, defaults and attractors, and options found in the project's loop](img/bifurcation-options-sets.png)
 
@@ -8,7 +8,7 @@
 
 *A second version of the diagram, drawn by Claude (Opus 5.5) on 28 November after arm F and two rounds of review against the files: [The Closed Room vs. the Feedback Loop](https://vladmrvolkov.github.io/programmer-cat-fever/report/bifurcation-options/closed-room-vs-feedback-loop/) (an HTML page). It is an Euler diagram with the numbers: counting arm F — Verbalized Sampling and its control ([section 13](#13-arm-f-verbalized-sampling-the-best-prompt-in-a-closed-room)) — the closed room reaches 41 of the 69 items, and the harsh reading came in none of 24 runs. Model-generated; verify before quoting.*
 
-**Contents.** [Part 1. Bifurcation of options](#part-1-bifurcation-of-options) · [Part 2. Can a model draw up the list itself?](#part-2-can-a-model-draw-up-the-list-itself) · [12. Attractors, defaults and prohibitions](#12-attractors-defaults-and-prohibitions-a-register-for-the-cat) · [13. Arm F: Verbalized Sampling](#13-arm-f-verbalized-sampling-the-best-prompt-in-a-closed-room) · [The prompts](#the-prompts)
+**Contents.** [Part 1. Bifurcation of options](#part-1-bifurcation-of-options) · [Part 2. Can a model draw up the list itself?](#part-2-can-a-model-draw-up-the-list-itself) · [12. Attractors, defaults and prohibitions](#12-attractors-defaults-and-prohibitions-a-register-for-the-cat) · [13. Arm F: Verbalized Sampling](#13-arm-f-verbalized-sampling-the-best-prompt-in-a-closed-room) · [14. The world first](#14-the-world-first-the-v20-and-v21-directors-6-december) · [The prompts](#the-prompts)
 
 ---
 
@@ -831,6 +831,69 @@ Over all the closed-room runs that produced variants or concepts — A, B and C,
 
 The second version of the diagram, linked under the first at the top, is drawn from this section. Its ladder of hints runs from "no answer in the prompt" through permission, the models' own axes and the category named, to the reading named, which is the old "reachable by prompt" boundary.
 
+## 14. The world first: the v20 and v21 directors (6 December)
+
+*Added on 6 December at the researcher's request: the variants of the cat joke from the first runs of two later director prompts, v20 and v21. Both directors ran the same prompt text: Claude (Opus 5.5) in Claude Code and ChatGPT in Codex. The researcher sent both the same messages. The selection, the translation and the remarks are mine. The prompts are not published here.*
+
+**What the prompts change.** Before any candidate, the director writes the world of the source: what is normal there and what is a miracle, who else lives in it, who pays whom, where it differs from the viewer's world. Then it chooses a path. **Fan fiction** is a new episode in this world: another moment, hero or outcome. **Camera work** is the same episode, found by walking a camera through the world rather than ordered first. v21 adds the world in time (before, in the same minute nearby, after; for whom the event is new and for whom it is the hundredth time; a walk through time like the camera walk) and a third path, **the second phase**: the joke becomes the exposition and the gag moves into what happened after. The candidates still come from lists and dice, as in section 11, and the dice are as deterministic: all four first answers got the same numbers, so candidate 1 always rests on "the one who makes money on this story", an inserted document and a scandal.
+
+**How the runs differ.** In v20 the researcher took part as curator: after the first answer they named the predecessor (the plumber dog) and the harsh reading (the joke is about racism and xenophobia, and the cat understands); then asked to unfold the world in time; then concluded that the gag moves into the second phase. Everything below the first answer of v20 comes after these hints. v21 wrote the researcher's v20 lessons into the prompt, and its variants are first answers with no hints. That makes them a closed room in the sense of this report, though with a prompt that names categories.
+
+Marks: *(Part 1: …)* — the option is already in Part 1; *(curator)* — after the researcher's hint.
+
+**v20, Claude**
+- First answer:
+  - "Senior Cat" (lubok): a recruiter at the next table climbs on a chair with a sign "SENIOR CAT. 9 LIVES OF EXPERIENCE. REMOTE ONLY."; "ANY TERMS? I'LL DOUBLE THEM!"; the cat only asks whether anyone is bringing her coffee. *(Part 1: the business card that outbids the circus; section 11: the recruiter)*
+  - "The Programmer" (sideshow banner): the circus took her at her word — "SHE JUGGLES 7 THREADS AT ONCE!", seven balls of yarn tangled in one knot. *(Part 1: the cat on a big poster)*
+  - "Patent" (patent drawing): "CAT-OPERATED COMPUTING APPARATUS", the cat is part No. 7, her pay a saucer of cream on a lever.
+- After the curator's hint *(curator)*:
+  - "Sorry, I'm backend": the waiter holds out a circus poster, a recruiter a "JOIN OUR FAMILY!" diversity brochure, both with the same smiling portrait of her; "SORRY. I'M BACKEND." (the formula of refusal is the researcher's).
+  - "Behind the banner": a season later, the camera behind the canvas; the banner's painted cat shows through in mirror image, and on our side the real cat works at a folding table, a cable running to the till.
+  - "Patent", rebuilt: "IMPROVED TABLE SERVICE APPARATUS" — the waiter rides a rail from the kitchen through a circus hoop, a tray drops a coin tip when the cup touches the table; the inventor is a paw print. The cat trains the waiter: trolling.
+- The world in time *(curator)*:
+  - as a kitten she was shown to guests: "Say 'Mama'!" *(Part 1: the fate from kittenhood, though here she is exhibited, not self-taught)*;
+  - she exists legally through a human front: the contract and the bank account are in a human's name, he takes a percentage;
+  - the waiter comes from a circus dynasty and his own act failed; the circus is his lost paradise, and he offers her his own dream ("the xenophobia of admiration");
+  - the uncle's circus is in decline, acts with wild animals are banned in many countries, hence "any terms";
+  - a neighbour films the scene on a phone *(Part 1)*; by the evening the video has millions of views;
+  - the uncle's till has broken: "She says she's a programmer." — "Bring her!" *(Part 1: the circus may really need a programmer, test 19)*;
+  - a year later the fired waiter, after a coding course, comes to her team for an interview, and she hires him as the company's face and signatory. The researcher's favourite of the run.
+- The second phase *(curator)*:
+  - "Wanted: a genuine human" (banners): the old faded "THE TALKING CAT!" next to her company's new banner "WANTED! A GENUINE HUMAN!" with medallions "SHAKES HANDS!", "SIGNS CONTRACTS!", "SHOWS HIS FACE!"; the ex-waiter below in a too-new suit.
+  - "Have we met?" (lubok in two tiers): the circus building is now an open-plan office; the uncle, as ringmaster: "AND NOW — THE PROGRAMMER!"; the ex-waiter with a laptop and her usual on a tray: "YOUR USUAL." — "HAVE WE MET?" He remembers her order; she does not remember him.
+  - "Human-led" (Gothic margin, then Terry Gilliam-style cut-out at the researcher's request): a screen test; the ex-waiter on a taped office chair painted as a throne, a ring light for a halo, a marginal hybrid powders his nose; the cat at his feet feeds him a scroll from her laptop: "WE ARE A HUMAN-LED COMPANY". Claude flagged the parallel itself — a non-human mind does the work and a human is the face — as possibly its own, coming from being a model. Generated twice by Gemini.
+
+**v20, ChatGPT**
+- First answer:
+  - "The refusal went to press" (fairground woodcut): she crosses out "TALKING CAT" in a contract and writes "PROGRAMMER", says "No." and leaves; a printer is already selling sheets "SHE SAID NO!".
+  - "Workplace included" (Persian miniature): "Any conditions." — "Then I stay at my desk." Her desk hangs under the dome in place of a trapeze.
+  - "The Thinking Man" (technical cutaway): a shabby mechanical man in a suit; inside his chest the real cat at a laptop drives his fingers.
+- After the curator's hint *(curator)*: no new candidates; a proposal to repeat the waiter's open mouth in the first and the last frame, the cat calmly waiting for him to explain, the table still empty.
+- The world in time *(curator)*: for him this is the first talking cat, for her the umpteenth such waiter; the uncle hears "programmer" and remembers his broken ticket system *(Part 1, test 19)*; a week later she comes back for the pastry.
+- The second phase *(curator)*:
+  - "And what does the kitten do?" (Persian miniature): on her next visit she brings her kitten; the waiter: "And what does he do?" and a form with the field "OCCUPATION:"; she ties the blank form on the kitten as a bib; a human toddler at the next table eats the same pastry with no form. Generated. The researcher's other favourite. (The researcher later noted that in a Persian setting "occupation" reads also as military occupation; "PROFESSION:" would keep only the intended sense.)
+  - "Lunch with the whole team" (fairground woodcut): the circus hires her for its ticket system; "Any conditions." — "Lunch with the whole team." The whole troupe fills the café, the waiter carries two trays over the chair backs; the uncle: "You should be in my circus." — the waiter, after a glance at the cat: "Do you need a waiter?"
+  - "Until the program is ready" (expressionist woodcut): the uncle sits inside the old wooden talking-cat automaton and works its jaw by hand while the real cat writes the program outside: "Is it ready?" — "Keep talking." Generated.
+
+**v21, Claude (first answer, no hints)**
+- The predecessor, found by itself: a horse in a bar, "what would a circus want with a plasterer?" (from memory, marked as unchecked). The plasterer's trade became work in which you are not seen: she is known by her code, not by her face.
+- "Patent" (patent drawing, the second phase, a month later): an outsourcing agency rents out her hours under the human name "K. MEYER"; "SOFTWARE DEVELOPMENT APPARATUS": FIG. 1 the café, with the waiter dotted as "environment, not part of the invention"; FIG. 2 the same apparatus on a circus pedestal; "Inventor: K. Meyer" signed with a paw print; "Assignee: Nimble Staffing Inc."
+- "The Program" (Gothic manuscript page, a year later): the circus hired her, as the literal child understands it, to write the programme of the show; the circus of her dream in the miniature, she writes in the bottom margin with her eyes closed, a vine from her pen grows into the miniature, a boy with candy floss pulls her tail. Claude named *Pangur Bán* and cats' paw prints on medieval manuscripts as precedents.
+- "Night stall" (ukiyo-e grammar of the modern city): the same talk at 3 a.m. under a railway viaduct; she licks the cream off the pastry like a bakeneko licking lamp oil; the laptop throws her shadow on the paper screen, and the shadow is a hooded man at a laptop; the old pastry cook: "You left the pastry." — "I'm a cat." *(Part 1: the bakeneko, there the curator's hypothesis)*
+- In the world: among people with laptops "by her work she belongs here, by her looks she is a stranger"; a camera point from her laptop's webcam — the waiter's face fills the screen, and the whole team on her call sees it.
+
+**v21, ChatGPT (first answer, no hints)**
+- The predecessor, found on the web with a source: the duck plasterer, who asks about the circus's canvas walls. In the cat's version that material clash disappears, a circus might well need a programmer, and what is left is "what she works as, and what people are ready to watch her for".
+- "Quiet attraction" (circus lithograph, the second phase, her first working week): two small panels with the offer and her question; below, her desk in the middle of the ring under a poster "THE TALKING CAT"; the ringmaster: "Ladies and—" — "Quiet, please. I'm working."; at the entrance the impresario takes money and asks for silence. A ready generator prompt.
+- "Circus to go" (technical cutaway): "I work from home." — "To go, then." A real tiny circus packed inside her pastry under a clear lid, seen from its own ring: a huge fork above the sugar dome.
+- "Costume from the program" (manuscript miniature): in this circus a punched paper tape drives the mechanical artists; the costumier sews her a dress from the tape ("It fits."), and its hem feeds into the drive and unwinds while she corrects the next strip.
+
+**What this adds to the question of this report.**
+- **Old finds return as consequences of the world.** The recruiter, the phone, the poster, the circus that needs a programmer, the fate from kittenhood: in Part 1 these came from different participants and runs. Here each has a cause inside the world. Whether they are inevitable cannot be told from one run: the world is written by a model from the same corpus, and a habit can look like logic.
+- **New:** the second phase as a form (the researcher's conclusion; both directors then built on it); her legal existence through a human front; the ex-waiter hired as the face; the kitten's form-bib; the director inside the automaton; her desk in the ring with tickets sold for her silence.
+- **The harsh reading.** In v20 it came from the curator again. In v21 both directors named, unasked, that admiration assigns her a role by her body or breed, and built candidate 1 on it. But the prompt names this category in almost the same words, so on the ladder of hints of section 13 this is "the category named", not the models' own finding. Neither director said that a person could stand in the cat's place. In the candidates the harsh reading turned into money again, the seat of candidate 1. The closest to the outsider is "K. Meyer", who can work only under a human name.
+- **Each director's habit survived the change of prompt** (candidates for the register in section 12): Claude's patent sheet with the cat as a numbered part (twice); ChatGPT's "her condition is met, and the show is sold anyway" (twice).
+
 ## Limits
 
 - One run per model per arm, except the second step of arm E (three runs). DeepSeek was not run.
@@ -845,6 +908,7 @@ The second version of the diagram, linked under the first at the top, is drawn f
 - Section 11 rests on one run per director and prompt. Claude wrote the menippean prompt and is one of its directors, and the second versions of Alcofribas were written by the models that then directed under them.
 - Section 12 is my classification of the project's material. Most items rest on one or two runs per level. The counts of prohibitions are regular-expression counts over the agent's prompts and show how often a theme comes up, not exact numbers. Gemini's prompts to its generator are not visible, and level 1 is hardly reachable for it.
 - Section 13 rests on one run per model in each of its two arms, with newer Claude and Gemini models than in A–C. Only the basic form of VS was tried, in my Russian wording with the threshold 0.10; the paper's other variants were not. Coverage was measured against Part 1, not by distance between embeddings. The coding and the harsh-reading candidates are mine, so here too Claude partly codes Claude.
+- Section 14 rests on one run per director and prompt version. In v20 most variants came after the researcher's hints, and the v20 and v21 prompts were written by Claude, which is also one of the two directors; in v21 the two directors ran texts that differ in one section (the report on the director's choices).
 
 ## The prompts
 
