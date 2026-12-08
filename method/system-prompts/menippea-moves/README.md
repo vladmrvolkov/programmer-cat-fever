@@ -31,7 +31,7 @@ Laughter became a working question of step 4 ("who finds it funny now, and at wh
 
 ## The version for the armorial
 
-[heraldry/director.md](heraldry/director.md) is a shorter version made the same day for the fantasy armorial: four things given away (the first device to the draft, the support to an outsider, the move to the dice, interpretation to nobody), six outsiders, six moves recast as operations on one heraldic figure, dice counted from the letters of a node's caption, and the rule that a finished catalogue and fixed devices are not thrown again. ChatGPT worked under it on the armorial's last two tasks; before that, Claude and Gemini had worked on the armorial's brief under the full prompt. See [The fantasy armorial](../../../report/fantasy-armorial/README.md).
+[heraldry/director.md](heraldry/director.md) is a shorter version made the same day for the fantasy armorial: four things given away (the first device to the draft, the support to an outsider, the move to the dice, interpretation to nobody), six outsiders, six moves recast as operations on one heraldic figure, dice counted from the letters of a node's caption, and the rule that a finished catalogue and fixed devices are not thrown again. ChatGPT worked under it on the armorial's last two tasks; before that, Claude and Gemini had worked on the armorial's brief under the full prompt.
 
 ---
 

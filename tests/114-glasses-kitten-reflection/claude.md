@@ -1,0 +1,5 @@
+It looks like a joke built on contrast. At first glance it's the classic "intense late-night grind" scene: a young man in a dark hoodie, alone in a dark room, lit only by his monitor, with a keyboard in front of him and an energy drink can beside him. His expression is serious and focused, the look you'd expect from someone coding through the night, trading, or deep in a competitive game.
+
+The punchline is in his glasses: the reflection shows he's actually watching a fluffy gray kitten playing with a red ball of yarn. So all that brooding intensity is going into cat videos. It's a relatable gag about procrastination, or about how the most "serious" person online might just be unwinding with something wholesome.
+
+It also has some hallmarks of an AI-generated image. The text on the can is garbled nonsense, and the reflections in the two lenses are nearly identical, bright, and sharp, more like a picture pasted onto the glass than a real reflection, which would usually be dimmer, distorted, and slightly different in each lens.
